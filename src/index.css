@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@theme {
+  --color-saya-forest: #1b3022;   /* The dark header/text green */
+  --color-saya-lime: #84cc16;     /* The bright growth green */
+  --color-saya-sage: #f0f4f0;     /* The soft background tint */
+  --color-saya-accent: #6b8e23;   /* Olive/Earth tone for buttons */
+}
+
+@layer base {
+  body {
+    @apply bg-white text-saya-forest antialiased;
+  }
+}
